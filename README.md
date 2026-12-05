@@ -19,6 +19,10 @@
   <a href="https://discord.gg/WyBNCbZhBD">Discord</a>
 </p>
 
+<p align="center">
+  <a href="https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=installer"><img src="media/hero.jpg" alt="PremiereCopilot: AI editing inside Premiere Pro and DaVinci Resolve" width="100%"></a>
+</p>
+
 ## Install
 
 | | Premiere Pro | DaVinci Resolve |
