@@ -41,8 +41,8 @@ Every install starts by looking for the panel everywhere it can live (system and
 
 | | Where | Admin password |
 |---|---|---|
-| Premiere Pro, macOS | `~/Library/Application Support/Adobe/CEP/extensions/PremiereGPTBeta` (taken from the signed, notarized installer, signature checked) | no |
-| Premiere Pro, Windows | `%APPDATA%\Adobe\CEP\extensions\PremiereGPTBeta` | no (yes until the standalone panel zip is published: the signed installer runs silently) |
+| Premiere Pro, macOS | `~/Library/Application Support/Adobe/CEP/extensions/PremiereGPTBeta` | no |
+| Premiere Pro, Windows | `%APPDATA%\Adobe\CEP\extensions\PremiereGPTBeta` | no |
 | DaVinci Resolve, macOS | `/Library/Application Support/Blackmagic Design/DaVinci Resolve/Workflow Integration Plugins/davinciClaude` | yes (Resolve only reads that system folder) |
 | DaVinci Resolve, Windows | `%PROGRAMDATA%\Blackmagic Design\DaVinci Resolve\Support\Workflow Integration Plugins\davinciClaude` | yes |
 
