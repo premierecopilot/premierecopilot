@@ -1,0 +1,12 @@
+{
+  "name": "premierecopilot",
+  "version": "1.0.0",
+  "description": "Install the PremiereCopilot panel for Premiere Pro or DaVinci Resolve from the command line, without duplicates. Built for AI agents.",
+  "bin": { "premierecopilot": "bin/cli.js" },
+  "files": ["bin", "install.sh", "install.ps1"],
+  "engines": { "node": ">=18" },
+  "homepage": "https://www.premierecopilot.com/en/download",
+  "repository": { "type": "git", "url": "git+https://github.com/premierecopilot/premierecopilot.git" },
+  "keywords": ["premiere-pro", "davinci-resolve", "mcp", "ai-agents", "video-editing", "installer"],
+  "license": "MIT"
+}

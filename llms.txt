@@ -1,0 +1,9 @@
+# PremiereCopilot installer
+
+> One-line, duplicate-safe install of the PremiereCopilot panel for Premiere Pro and DaVinci Resolve, on macOS and Windows, for AI agents.
+
+- [README with commands and agent procedure](README.md)
+- [macOS script](install.sh)
+- [Windows script](install.ps1)
+- [MCP setup per assistant](https://www.premierecopilot.com/install.md)
+- [Video editing skill](https://github.com/premierecopilot/video-editing-skill)
