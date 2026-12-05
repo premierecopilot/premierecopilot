@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://www.premierecopilot.com/en/download?utm_source=github&utm_medium=installer">Download page</a> ·
-  <a href="https://www.premierecopilot.com/en/mcp?utm_source=github&utm_medium=installer">MCP server</a> ·
+  <a href="https://github.com/premierecopilot/premiere-pro-mcp">MCP server</a> ·
   <a href="https://github.com/premierecopilot/video-editing-skill">Video editing skill</a> ·
   <a href="https://docs.premierecopilot.com?utm_source=github&utm_medium=installer">Docs</a> ·
   <a href="https://discord.gg/WyBNCbZhBD">Discord</a>
@@ -71,6 +71,7 @@ Delete the folder listed in *What it installs*, then restart the editor.
 | | |
 |---|---|
 | Website | [premierecopilot.com](https://www.premierecopilot.com/en?utm_source=github&utm_medium=installer) · [davinciclaude.com](https://www.davinciclaude.com/en?utm_source=github&utm_medium=installer) |
+| MCP server | [premierecopilot/premiere-pro-mcp](https://github.com/premierecopilot/premiere-pro-mcp) |
 | Video editing skill | [premierecopilot/video-editing-skill](https://github.com/premierecopilot/video-editing-skill) |
 | YouTube | [@PremiereGPT](https://www.youtube.com/@PremiereGPT) |
 | Instagram | [@premierecopilot](https://www.instagram.com/premierecopilot) |
