@@ -75,7 +75,7 @@ Delete the folder listed in *What it installs*, then restart the editor.
 | Video editing skill | [premierecopilot/video-editing-skill](https://github.com/premierecopilot/video-editing-skill) |
 | Sound effects library | [premierecopilot/sound-effects-library](https://github.com/premierecopilot/sound-effects-library) |
 | YouTube | [@PremiereGPT](https://www.youtube.com/@PremiereGPT) |
-| Instagram | [@premierecopilot](https://www.instagram.com/premierecopilot) |
+| Instagram | [@premieregpt](https://www.instagram.com/premieregpt/) |
 | X | [@premierecopilot](https://x.com/premierecopilot) |
 | Discord | [Join the community](https://discord.gg/WyBNCbZhBD) |
 | Support | admin@premierecopilot.com |
