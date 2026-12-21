@@ -73,6 +73,7 @@ Delete the folder listed in *What it installs*, then restart the editor.
 | Website | [premierecopilot.com](https://www.premierecopilot.com/en?utm_source=github&utm_medium=installer) · [davinciclaude.com](https://www.davinciclaude.com/en?utm_source=github&utm_medium=installer) |
 | MCP server | [premierecopilot/premiere-pro-mcp](https://github.com/premierecopilot/premiere-pro-mcp) |
 | Video editing skill | [premierecopilot/video-editing-skill](https://github.com/premierecopilot/video-editing-skill) |
+| Sound effects library | [premierecopilot/sound-effects-library](https://github.com/premierecopilot/sound-effects-library) |
 | YouTube | [@PremiereGPT](https://www.youtube.com/@PremiereGPT) |
 | Instagram | [@premierecopilot](https://www.instagram.com/premierecopilot) |
 | X | [@premierecopilot](https://x.com/premierecopilot) |

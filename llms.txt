@@ -7,3 +7,4 @@
 - [Windows script](install.ps1)
 - [MCP setup per assistant](https://www.premierecopilot.com/install.md)
 - [Video editing skill](https://github.com/premierecopilot/video-editing-skill)
+- [Sound effects library, free, with a catalog for agents](https://github.com/premierecopilot/sound-effects-library)
